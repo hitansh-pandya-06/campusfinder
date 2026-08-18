@@ -1,0 +1,61 @@
+.status-filter-wrapper {
+  padding: 0.25rem 1.25rem 0.65rem 1.25rem;
+}
+
+.status-segmented-control {
+  display: flex;
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 3px;
+  gap: 3px;
+}
+
+.status-tab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0.25rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.status-tab:hover {
+  color: var(--text-primary);
+}
+
+.status-tab.active {
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.status-dot-lost {
+  color: var(--color-lost);
+}
+
+.status-dot-found {
+  color: var(--color-found);
+}
+
+.status-dot-claimed {
+  color: var(--color-claimed);
+}
+
+.status-tab.tab-lost.active {
+  color: var(--color-lost);
+}
+
+.status-tab.tab-found.active {
+  color: var(--color-found);
+}
+
+.status-tab.tab-claimed.active {
+  color: var(--color-claimed);
+}

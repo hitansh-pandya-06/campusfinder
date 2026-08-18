@@ -1,0 +1,111 @@
+.my-reports-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.activity-tabs-container {
+  padding: 0.75rem 1.25rem 0.25rem 1.25rem;
+}
+
+.activity-tabs-switch {
+  display: flex;
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 3px;
+  gap: 4px;
+}
+
+.activity-tab-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.activity-tab-btn:hover {
+  color: var(--text-primary);
+}
+
+.activity-tab-btn.active {
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.activity-content-container {
+  padding: 0.75rem 1.25rem 1.5rem 1.25rem;
+  flex: 1;
+}
+
+.activity-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.activity-item-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.my-report-manage-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding: 0 0.25rem;
+}
+
+.report-action-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  transition: all var(--transition-fast);
+}
+
+.pill-claim {
+  background-color: var(--color-claimed-light);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: var(--color-claimed);
+}
+
+.pill-claim:hover {
+  background-color: rgba(16, 185, 129, 0.25);
+  transform: translateY(-1px);
+}
+
+.pill-delete {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+
+.pill-delete:hover {
+  color: var(--color-lost);
+  border-color: var(--color-lost);
+  background-color: var(--color-lost-light);
+}
+
+.report-claimed-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-claimed);
+  padding: 0.25rem 0.6rem;
+}
